@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-cti-tools"
+version = "0.1.0"
+description = "Small MCP server (stdio) with CTI helpers: IOC extraction, snowflake dates, PHIA yardstick, check-host.net"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "IntelIberia"}]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["mcp", "cti", "threat-intelligence", "ioc", "osint"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Security",
+]
+
+[project.optional-dependencies]
+tls = ["certifi"]
+
+[project.scripts]
+mcp-cti-tools = "mcp_cti_tools.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mcp_cti_tools*"]

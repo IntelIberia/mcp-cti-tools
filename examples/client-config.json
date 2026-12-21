@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cti-tools": {
+      "command": "mcp-cti-tools",
+      "args": []
+    }
+  }
+}
